@@ -1,6 +1,6 @@
 # Random Forest Classifier - Practice Model
 
-Quick prototype model built to practise `RandomForestClassifier` workflows, train/test evaluation, and `GridSearchCV` hyperparameter tuning ahead of the **ForestShield** YSTE environmental susceptibility model.
+Quick prototype model built to practice `RandomForestClassifier` workflows, train/test evaluation, and `GridSearchCV` hyperparameter tuning ahead of the **ForestShield** YSTE environmental susceptibility model.
 
 - Generates a synthetic 1,000-sample binary classification dataset (`20` features, `15` informative, `5` redundant) via `make_classification`.
 - Splits data 80/20 (`train_test_split`) and evaluates a baseline `RandomForestClassifier` (`0.90` test accuracy).
